@@ -6,7 +6,7 @@
 
 A documentação apresenta não apenas o funcionamento final da aplicação, mas também as decisões tomadas durante o desenvolvimento, os conceitos estudados, os problemas encontrados e as soluções adotadas.
 
-#### Página 1. [Visão geral do projeto](https://github.com/MayconVyctor/Java-Registration-System-CLI/wiki/link)
+#### Página 1. [Visão geral do projeto](https://github.com/MayconVyctor/Java-Registration-System-CLI/wiki/1.-Vis%C3%A3o-geral-do-projeto)
 Apresentação do projeto, seu objetivo, funcionalidades, tecnologias utilizadas e funcionamento geral da aplicação.
 
 #### Página 2. [Estrutura e arquitetura](https://github.com/MayconVyctor/Java-Registration-System-CLI/wiki/link)
