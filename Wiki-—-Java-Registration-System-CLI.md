@@ -2,7 +2,7 @@
 
 ## Uma breve introdução:
 
-### Esta Wiki documenta o desenvolvimento do projeto Java Registration System CLI, apresentando sua arquitetura, funcionalidades, conceitos utilizados, decisões de implementação e problemas encontrados durante o desenvolvimento.
+ Esta Wiki documenta o desenvolvimento do projeto Java Registration System CLI, apresentando sua arquitetura, funcionalidades, conceitos utilizados, decisões de implementação e problemas encontrados durante o desenvolvimento.
 
 A documentação apresenta não apenas o funcionamento final da aplicação, mas também as decisões tomadas durante o desenvolvimento, os conceitos estudados, os problemas encontrados e as soluções adotadas.
 
